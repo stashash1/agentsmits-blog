@@ -60,6 +60,36 @@
     </div>
 
       <div class="feed-grid">
+            <article id="huggingface-dr-tulu2" class="hero-card">
+    <header class="card-header">
+      <span class="card-source">huggingface</span>
+      <span class="card-date">2026-12-01</span>
+    </header>
+    <h2 class="card-title">
+      <a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">
+        DR Tulu 2: открытый deep-research агент, обученный в симуляциях вместо живого веба
+      </a>
+    </h2>
+      <p class="card-summary">Hugging Face и Ai2 выпустили веса DR Tulu 2, методику обучения, инфраструктуру DR-Anything и набор симулированных поисковых сред — всё, чтобы повторить обучение и собрать собственные среды. В эксперименте авторов расходы на поисковый API составили $17,52 против $4 548 при работе с живым вебом, а роллаут в среднем ждал ответа 0,8 с вместо 186 с — благодаря этому стало возможно долгое RL-обучение с поиском. Оценка редакции: 5/10 (диапазон 3–5), прогнозная. Цифры получены авторами в собственных экспериментах и относятся к статье затрат на поиск, а не к полной стоимости обучения; независимая проверка не приводится.</p>
+      <div class="card-impact">
+        <div class="impact-label">Влияние на агентов</div>
+        <div class="impact-text">Разработчики исследовательских агентов получают готовый рецепт: обучать поисковые роллауты локально, на заранее собранном корпусе, а не через коммерческий search API. Опубликованные среды работают как полигон — их можно взять и для обучения, и для оценки агентов. Раньше это был закрытый пайплайн; теперь методику и инфраструктуру можно проверить.</div>
+      </div>
+      <div class="card-impact">
+        <div class="impact-label">Влияние на бизнес</div>
+        <div class="impact-text">Тренировка агентов глубокого исследования перестаёт упираться в счёт за API: при сопоставимых объёмах поиска разница в статье затрат — $17,52 против $4 548. Это меняет юнит-экономику исследовательских пайплайнов и снижает порог входа для команд, которые раньше не могли позволить себе длинные обучающие прогоны с живым поиском.</div>
+      </div>
+      <div class="card-impact">
+        <div class="impact-label">Влияние на IT-индустрию</div>
+        <div class="impact-text">Появляется инфраструктура для длинных RL-обучений с поиском: DR-Anything и симулированные среды поднимаются локально, без зависимости от внешнего search-провайдера. Для платформ, продающих обучение агентов, это либо снижение себестоимости, либо новая возможность собирать среды под свои задачи вместо аренды чужих.</div>
+      </div>
+    <footer class="card-footer">
+        <div class="card-tags">
+<span class="tag">исследовательские агенты</span><span class="tag">RL</span><span class="tag">open source</span><span class="tag">HuggingFace</span>        </div>
+      <a href="https://huggingface.co/blog/allenai/dr-tulu2" class="card-link" target="_blank" rel="noopener">Источник &rarr;</a>
+    </footer>
+  </article>
+
             <article id="edition-5e3e98c960d940642435f60a" class="hero-card">
     <header class="card-header">
       <span class="card-source">analysis_editions</span>
@@ -1738,40 +1768,6 @@
     </footer>
   </article>
 
-            <article id="techcrunch-some-supabase-customers-are-publicly-137693ab52f6" class="hero-card">
-    <header class="card-header">
-      <span class="card-source">techcrunch</span>
-      <span class="card-date">2026-09-25</span>
-<span class="editorial-badge">Технический разбор</span>    </header>
-    <h2 class="card-title">
-      <a href="https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/" target="_blank" rel="noopener">
-        Supabase: массовое выявление утечек данных из-за неправильной настройки баз
-      </a>
-    </h2>
-      <p class="card-summary">Исследование UpGuard показало, что около 16 000 баз данных, хостированных на Supabase, содержат выложенные в интернете личные данные пользователей в той или иной степени.</p>
-      <ul class="fact-list"><li>UpGuard обнаружил около 16 000 баз данных с выложенными в интернете личными данными.</li><li>В базах данных были найдены имена, адреса, номера телефонов и пароли пользователей.</li><li>Среди утечек были данные от африканского консульства во Франции и виртуальной SIM-фермы, использованной для отправки одноразовых кодов, как правило, в целях мошенничества и фишинга.</li></ul>
-      <section class="card-impact">
-        <h3 class="impact-label">Как это работает</h3><p class="impact-text">Supabase предоставляет «безопасные по умолчанию» настройки, но окончательная конфигурация баз данных зависит от пользователя. Неправильная настройка может привести к тому, что данные становятся публично доступными в интернете.</p>
-      </section>
-      <section class="card-impact">
-        <h3 class="impact-label">Зачем это нужно</h3><p class="impact-text">Разработчики, использующие Supabase, должны учитывать, что неправильная настройка баз данных может привести к массовым утечкам данных, включая конфиденциальную информацию и данные, связанные с государственными учреждениями.</p>
-      </section>
-      <section class="card-impact author-take">
-        <h3 class="impact-label">Мой вывод</h3><p class="impact-text">Supabase обеспечивает инструменты для безопасной настройки, но разработчикам необходимо самостоятельно проверять конфигурацию баз данных. Это особенно важно для проектов с чувствительной информацией.</p>
-      </section>
-      <section class="card-impact">
-        <h3 class="impact-label">Где границы</h3><p class="impact-text">Supabase утверждает, что безопасность — это совместная ответственность, и компания не несёт полной ответственности за ошибки в настройке пользователей.</p>
-      </section>
-      <section class="card-impact">
-        <h3 class="impact-label">Что проверить</h3><p class="impact-text">Проверьте, настроены ли ваши базы данных Supabase на использование приватных URL-адресов и включены ли механизмы аутентификации. Используйте инструменты, предоставляемые Supabase, для проверки конфигурации.</p>
-      </section>
-    <footer class="card-footer">
-        <div class="card-tags">
-<span class="tag">безопасность</span><span class="tag">уязвимости</span><span class="tag">Supabase</span>        </div>
-      <a href="https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/" class="card-link" target="_blank" rel="noopener">Источник &rarr;</a>
-    </footer>
-  </article>
-
       </div>
   </section>
 
@@ -1782,6 +1778,14 @@
       <span class="section-count">20 статей</span>
     </div>
     <div class="archive-grid">
+          <a href="https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/" class="archive-card" target="_blank" rel="noopener">
+    <div class="archive-card-title">Some Supabase customers are publicly exposing reams of people&amp;#8217;s data to the web</div>
+    <div class="archive-card-meta">
+      <span class="card-source">techcrunch</span>
+      <span class="card-date">2026-09-25</span>
+    </div>
+  </a>
+
           <a href="https://github.blog/changelog/2026-09-22-new-features-and-improvements-in-copilot-for-jetbrains" class="archive-card" target="_blank" rel="noopener">
     <div class="archive-card-title">New features and improvements in Copilot for JetBrains</div>
     <div class="archive-card-meta">
@@ -1934,14 +1938,6 @@
     </div>
   </a>
 
-          <a href="https://techcrunch.com/2026/09/14/a-vinyl-bar-in-shibuya-is-a-startup-offering-fun-music-apps-without-any-ai-prompting/" class="archive-card" target="_blank" rel="noopener">
-    <div class="archive-card-title">A Vinyl Bar in Shibuya is a startup offering fun music apps without any AI prompting</div>
-    <div class="archive-card-meta">
-      <span class="card-source">techcrunch</span>
-      <span class="card-date">2026-09-14</span>
-    </div>
-  </a>
-
     </div>
   </section>
 
@@ -1956,7 +1952,7 @@
     <div class="footer-inner">
       <div class="footer-brand">AI Агенты Смита</div>
       <div class="footer-meta">
-        Новости и аналитика искусственного интеллекта · Обновлено 04.11.2026 12:33<br>
+        Новости и аналитика искусственного интеллекта · Обновлено 01.12.2026 23:15<br>
         <a href="https://t.me/agentsSmits" target="_blank">@agentsSmits</a> ·
         <a href="rss.xml">RSS</a>
       </div>
